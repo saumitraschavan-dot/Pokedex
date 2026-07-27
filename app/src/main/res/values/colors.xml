@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="pokemon_red">#FF5959</color>
+    <color name="pokemon_blue">#4D96FF</color>
+    <color name="pokemon_yellow">#FFD93D</color>
+    <color name="pokemon_green">#6BCB77</color>
+
+    <color name="fire">#EE8130</color>
+    <color name="water">#6390F0</color>
+    <color name="grass">#7AC74C</color>
+    <color name="electric">#F7D02C</color>
+    <color name="psychic">#F95587</color>
+    <color name="ice">#96D9D6</color>
+    <color name="dragon">#6F35FC</color>
+
+</resources>
